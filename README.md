@@ -1,5 +1,7 @@
 # info-hub（信息中枢）
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 把本机**正在发生的事**收进一个库里，加工成**待办清单**与**报表**，需要时用系统通知轻提一句，并给一个
 **能手改、每次改动都留痕**的本地控制台。
 
@@ -299,3 +301,7 @@ m5 12 / m5b 17 / m7 24 / m8 13 / m10 18 / m11 16 / m12 13 / m13 15 / m14 13 / m1
 保留期 `retention_days`，过期由 `info-hub-prune.timer` 清。
 **截屏单列**：图只在本机 `~/.dsh/info-hub/screens/`（1280 宽 JPEG），元数据一条 `privacy=sensitive` 事件；
 7 天后图被 `hub-screencast prune` 删掉、只留元数据；不上传任何地方。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
